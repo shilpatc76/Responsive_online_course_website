@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Detail — Learnify</title>
+    <meta name="description"
+        content="In-depth course page with curriculum, instructor info, student reviews, and enrollment." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+    <!-- ══ NAVBAR ══════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🎓</div>
+                <span>Learnify</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline">Sign In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#testimonials">Reviews</a>
+        <a href="#" class="btn btn-outline">Sign In</a>
+        <a href="#" class="btn btn-primary">Get Started Free</a>
+    </div>
+
+    <!-- ══ DETAIL HERO ══════════════════════════ -->
+    <section class="detail-hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+        </div>
+        <div class="container" style="position:relative;z-index:2;">
+            <div class="detail-layout">
+                <!-- Left: Info -->
+                <div>
+                    <div class="detail-badge-row">
+                        <span class="badge badge-purple" id="d-category">Development</span>
+                        <span class="badge badge-cyan" id="d-level">Intermediate</span>
+                        <span style="font-size:0.82rem;color:var(--text-muted);">🔥 Bestseller</span>
+                    </div>
+                    <h1 class="detail-title" id="d-title">Complete Web Development Bootcamp</h1>
+                    <p style="color:var(--text-secondary);line-height:1.75;margin-bottom:20px;max-width:600px;"
+                        id="d-description">
+                        Master web development from scratch. Build real projects with the latest technologies.
+                    </p>
+                    <div class="detail-info">
+                        <span id="d-stars"><span class="stars">★★★★★</span></span>
+                        <span style="color:#fbbf24;font-weight:700;" id="d-rating">4.9</span>
+                        <span id="d-reviews">(12,480 reviews)</span>
+                        <span>👥 <span id="d-students">54,200</span></span>
+                    </div>
+                    <div class="detail-info">
+                        <span>⏱ <span id="d-duration">42h 30m</span> total</span>
+                        <span>📋 <span id="d-lessons">312</span> lessons</span>
+                        <span>📅 Last updated March 2024</span>
+                    </div>
+                    <div class="detail-instructor-row">
+                        <div class="testimonial-avatar" id="d-initials" style="width:44px;height:44px;">SJ</div>
+                        <div>
+                            <div style="font-size:0.8rem;color:var(--text-muted);">Created by</div>
+                            <div style="font-weight:600;" id="d-instructor">Sarah Johnson</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:20px;" id="d-tags">
+                        <!-- Tags rendered by JS -->
+                    </div>
+                </div>
+
+                <!-- Right: Enroll Card -->
+                <div>
+                    <div class="enroll-card">
+                        <div class="enroll-card-thumb" id="d-thumb"
+                            style="background: linear-gradient(135deg, #1a1a4e 0%, #0d2b54 100%);">
+                            <span style="font-size:4rem;" id="d-emoji">💻</span>
+                        </div>
+                        <div class="enroll-card-body">
+                            <div class="enroll-price gradient-text" id="d-price">$89</div>
+                            <div class="enroll-original" id="d-original">Was $199</div>
+                            <a href="#" class="btn btn-primary"
+                                style="width:100%;justify-content:center;margin-bottom:12px;font-size:1rem;padding:16px;">
+                                🚀 Enroll Now
+                            </a>
+                            <a href="#" class="btn btn-outline"
+                                style="width:100%;justify-content:center;font-size:0.9rem;padding:14px;">
+                                Try Free Preview
+                            </a>
+                            <div class="enroll-features">
+                                <div class="enroll-feature"><span class="check">✓</span> Full lifetime access</div>
+                                <div class="enroll-feature"><span class="check">✓</span> Access on mobile & desktop
+                                </div>
+                                <div class="enroll-feature"><span class="check">✓</span> Certificate of completion</div>
+                                <div class="enroll-feature"><span class="check">✓</span> Downloadable resources</div>
+                                <div class="enroll-feature"><span class="check">✓</span> 30-day money-back guarantee
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ COURSE CONTENT ═══════════════════════ -->
+    <section style="padding: 60px 0; background: var(--bg-primary);">
+        <div class="container">
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="tab-curriculum">Curriculum</button>
+                <button class="tab-btn" data-tab="tab-overview">Overview</button>
+                <button class="tab-btn" data-tab="tab-instructor">Instructor</button>
+                <button class="tab-btn" data-tab="tab-reviews">Reviews</button>
+            </div>
+
+            <!-- ── Curriculum Tab ── -->
+            <div class="tab-pane active" id="tab-curriculum">
+                <div
+                    style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:16px;">
+                    <div>
+                        <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:6px;">Course Curriculum</h2>
+                        <p style="color:var(--text-muted);font-size:0.88rem;" id="d-curriculum-meta">312 lessons • 42h
+                            30m total</p>
+                    </div>
+                </div>
+
+                <!-- Accordion sections -->
+                <div class="accordion-item open">
+                    <div class="accordion-header">
+                        <div class="accordion-header-left">
+                            <span class="accordion-icon">▼</span>
+                            <div>
+                                <div class="accordion-title">Section 1: Getting Started & Setup</div>
+                                <div class="accordion-meta">8 lessons • 1h 20m</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-body open">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Introduction to the course <span
+                                    class="lesson-duration">5:42</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Setting up your development
+                                environment <span class="lesson-duration">12:15</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Installing VS Code & extensions
+                                <span class="lesson-duration">8:30</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">📄</span> Course resources & downloads
+                                <span class="lesson-duration">Free</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> How the web works (overview)
+                                <span class="lesson-duration">15:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Understanding HTTP & HTTPS <span
+                                    class="lesson-duration">9:45</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Introduction to browsers & dev
+                                tools <span class="lesson-duration">11:20</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">🧪</span> Quiz: Web Fundamentals <span
+                                    class="lesson-duration">10 questions</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion-header-left">
+                            <span class="accordion-icon">▼</span>
+                            <div>
+                                <div class="accordion-title">Section 2: HTML5 — The Foundation</div>
+                                <div class="accordion-meta">24 lessons • 4h 15m</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-body">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> HTML document structure <span
+                                    class="lesson-duration">7:30</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Semantic HTML elements <span
+                                    class="lesson-duration">14:20</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Forms & input types <span
+                                    class="lesson-duration">18:45</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Tables, lists & media <span
+                                    class="lesson-duration">12:10</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> HTML5 APIs overview <span
+                                    class="lesson-duration">9:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">🧪</span> Project: Build a portfolio page
+                                <span class="lesson-duration">45:00</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion-header-left">
+                            <span class="accordion-icon">▼</span>
+                            <div>
+                                <div class="accordion-title">Section 3: CSS3 & Modern Layouts</div>
+                                <div class="accordion-meta">32 lessons • 6h 40m</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-body">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> CSS selectors & specificity <span
+                                    class="lesson-duration">10:30</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Box model deep dive <span
+                                    class="lesson-duration">13:15</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Flexbox — Complete guide <span
+                                    class="lesson-duration">28:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> CSS Grid — Complete guide <span
+                                    class="lesson-duration">32:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Responsive design & media queries
+                                <span class="lesson-duration">20:45</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> CSS animations & transitions
+                                <span class="lesson-duration">18:20</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">🧪</span> Project: Responsive landing page
+                                <span class="lesson-duration">60:00</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion-header-left">
+                            <span class="accordion-icon">▼</span>
+                            <div>
+                                <div class="accordion-title">Section 4: JavaScript — From Zero to Hero</div>
+                                <div class="accordion-meta">48 lessons • 10h 15m</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-body">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Variables, data types & operators
+                                <span class="lesson-duration">14:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Functions & scope <span
+                                    class="lesson-duration">18:30</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> DOM manipulation <span
+                                    class="lesson-duration">22:45</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Events & event listeners <span
+                                    class="lesson-duration">16:20</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Async JS: Promises, async/await
+                                <span class="lesson-duration">28:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Fetch API & REST calls <span
+                                    class="lesson-duration">19:15</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion-header-left">
+                            <span class="accordion-icon">▼</span>
+                            <div>
+                                <div class="accordion-title">Section 5: React.js Framework</div>
+                                <div class="accordion-meta">56 lessons • 12h 00m</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-body">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> React fundamentals & JSX <span
+                                    class="lesson-duration">16:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> Components & props <span
+                                    class="lesson-duration">20:30</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> State management with useState
+                                <span class="lesson-duration">18:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> React hooks deep dive <span
+                                    class="lesson-duration">35:00</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">▶</span> React Router & navigation <span
+                                    class="lesson-duration">22:15</span></li>
+                            <li class="lesson-item"><span class="lesson-icon">🧪</span> Final Project: Full E-Commerce
+                                App <span class="lesson-duration">3h 00m</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Overview Tab ── -->
+            <div class="tab-pane" id="tab-overview">
+                <h2 style="font-size:1.4rem;font-weight:700;margin-bottom:20px;">What You'll Learn</h2>
+                <div
+                    style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-bottom:40px;">
+                    <div class="enroll-feature"><span class="check">✓</span> Build fully responsive websites from
+                        scratch</div>
+                    <div class="enroll-feature"><span class="check">✓</span> Master HTML5, CSS3 and modern JavaScript
+                        (ES6+)</div>
+                    <div class="enroll-feature"><span class="check">✓</span> Build React applications with hooks &
+                        context</div>
+                    <div class="enroll-feature"><span class="check">✓</span> Create backend APIs with Node.js & Express
+                    </div>
+                    <div class="enroll-feature"><span class="check">✓</span> Work with databases using MongoDB & SQL
+                    </div>
+                    <div class="enroll-feature"><span class="check">✓</span> Deploy websites to the cloud (AWS, Vercel)
+                    </div>
+                    <div class="enroll-feature"><span class="check">✓</span> Write clean, maintainable, professional
+                        code</div>
+                    <div class="enroll-feature"><span class="check">✓</span> Build a compelling portfolio of real
+                        projects</div>
+                </div>
+                <h2 style="font-size:1.4rem;font-weight:700;margin-bottom:16px;">Requirements</h2>
+                <ul
+                    style="list-style:disc;padding-left:20px;color:var(--text-secondary);display:flex;flex-direction:column;gap:8px;margin-bottom:40px;font-size:0.92rem;line-height:1.7;">
+                    <li>A computer with internet access (Mac, Windows, or Linux)</li>
+                    <li>No prior coding experience required — we start from absolute zero</li>
+                    <li>Enthusiasm to learn and build real projects</li>
+                </ul>
+                <h2 style="font-size:1.4rem;font-weight:700;margin-bottom:16px;">About This Course</h2>
+                <p style="color:var(--text-secondary);line-height:1.8;font-size:0.95rem;max-width:700px;"
+                    id="d-description2">
+                    This is the most comprehensive web development course available online. With 312 lessons and over 42
+                    hours of HD video content, you'll go from absolute beginner to confident full-stack developer. Every
+                    concept is taught through hands-on projects, ensuring you not only understand theory but can apply
+                    it in the real world. By the end, you'll have a full portfolio of projects and the skills employers
+                    are actively looking for.
+                </p>
+            </div>
+
+            <!-- ── Instructor Tab ── -->
+            <div class="tab-pane" id="tab-instructor">
+                <div style="display:flex;align-items:flex-start;gap:28px;flex-wrap:wrap;">
+                    <div class="testimonial-avatar" id="d-initials2"
+                        style="width:80px;height:80px;font-size:1.6rem;flex-shrink:0;">SJ</div>
+                    <div>
+                        <h2 style="font-size:1.4rem;font-weight:700;margin-bottom:6px;" id="d-instructor2">Sarah Johnson
+                        </h2>
+                        <p style="color:var(--accent-purple);font-size:0.9rem;margin-bottom:16px;">Senior Full-Stack
+                            Developer & Lead Instructor</p>
+                        <div
+                            style="display:flex;gap:24px;flex-wrap:wrap;margin-bottom:20px;font-size:0.85rem;color:var(--text-muted);">
+                            <span>⭐ 4.9 Instructor Rating</span>
+                            <span>💬 38,240 Reviews</span>
+                            <span>👥 121,000 Students</span>
+                            <span>🎬 8 Courses</span>
+                        </div>
+                        <p style="color:var(--text-secondary);line-height:1.8;font-size:0.92rem;max-width:620px;">
+                            Sarah is a senior full-stack developer with over 12 years of experience building products at
+                            companies like Google and Stripe. She has a passion for making complex technical concepts
+                            accessible to everyone, and has helped over 121,000 students successfully transition into
+                            tech careers. Her teaching style is hands-on, practical, and project-focused — exactly what
+                            employers need.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Reviews Tab ── -->
+            <div class="tab-pane" id="tab-reviews">
+                <div
+                    style="display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:start;margin-bottom:48px;flex-wrap:wrap;">
+                    <div style="text-align:center;">
+                        <div
+                            style="font-size:4rem;font-weight:900;line-height:1;background:var(--gradient-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+                            4.9</div>
+                        <div class="stars" style="font-size:1.4rem;margin:8px 0;">★★★★★</div>
+                        <div style="color:var(--text-muted);font-size:0.85rem;">Course Rating</div>
+                    </div>
+                    <div class="rating-bars">
+                        <div class="rating-bar">
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:78%"></div>
+                            </div><span class="stars" style="font-size:0.8rem;">★★★★★</span><span
+                                class="rating-bar-label">78%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:16%"></div>
+                            </div><span class="stars" style="font-size:0.8rem;">★★★★☆</span><span
+                                class="rating-bar-label">16%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:4%"></div>
+                            </div><span class="stars" style="font-size:0.8rem;">★★★☆☆</span><span
+                                class="rating-bar-label">4%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:1%"></div>
+                            </div><span class="stars" style="font-size:0.8rem;">★★☆☆☆</span><span
+                                class="rating-bar-label">1%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:1%"></div>
+                            </div><span class="stars" style="font-size:0.8rem;">★☆☆☆☆</span><span
+                                class="rating-bar-label">1%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review cards -->
+                <div style="display:flex;flex-direction:column;gap:24px;">
+                    <div class="testimonial-card" style="width:100%">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"This is without a doubt the best web development course I've ever
+                            taken. Sarah explains everything so clearly and the projects are amazing. I landed my first
+                            dev job 3 months after finishing!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">AP</div>
+                            <div>
+                                <div class="testimonial-name">Aisha Patel</div>
+                                <div class="testimonial-role">Frontend Developer • 2 months ago</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" style="width:100%">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The React section alone is worth the entire price. I went from
+                            knowing zero React to building full applications. The projects are real-world and the
+                            instructor's pace is perfect."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">TK</div>
+                            <div>
+                                <div class="testimonial-name">Tom Kim</div>
+                                <div class="testimonial-role">Full-Stack Developer • 1 month ago</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" style="width:100%">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"I tried many courses before this and nothing came close. The
+                            production quality, the depth of content, and Sarah's teaching style made everything click.
+                            Highly recommend."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MG</div>
+                            <div>
+                                <div class="testimonial-name">Maria González</div>
+                                <div class="testimonial-role">Software Engineer • 3 weeks ago</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /container -->
+    </section>
+
+    <!-- ══ RELATED COURSES ══════════════════════ -->
+    <section style="padding:60px 0 100px; background:var(--bg-secondary);">
+        <div class="container">
+            <div class="courses-header reveal" style="margin-bottom:40px;">
+                <div>
+                    <span class="section-label">✦ Related</span>
+                    <h2 class="section-title" style="font-size:1.8rem;">You Might Also <span
+                            class="gradient-text">Like</span></h2>
+                </div>
+                <a href="courses.html" class="btn btn-outline">Browse All →</a>
+            </div>
+            <div class="courses-grid" id="related-courses-grid">
+                <!-- Rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ═══════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo" style="display:inline-flex">
+                        <div class="logo-icon">🎓</div>
+                        <span>Learnify</span>
+                    </a>
+                    <p>Empowering learners worldwide with world-class education. Learn anything, anywhere, at your own
+                        pace.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">𝕏</a>
+                        <a href="#" class="social-icon">in</a>
+                        <a href="#" class="social-icon">▶</a>
+                        <a href="#" class="social-icon">◎</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">UI/UX Design</a></li>
+                        <li><a href="courses.html">Data Science</a></li>
+                        <li><a href="courses.html">Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Partnerships</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Student FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2024 Learnify. All rights reserved.</p>
+                <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/courses.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Render related courses on detail page
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('related-courses-grid');
+            if (grid && typeof COURSES !== 'undefined') {
+                const params = new URLSearchParams(location.search);
+                const id = parseInt(params.get('id')) || 1;
+                const related = COURSES.filter(c => c.id !== id).slice(0, 3);
+                grid.innerHTML = related.map(c => renderCourseCard(c)).join('');
+                setTimeout(initReveal, 100);
+            }
+        });
+    </script>
+</body>
+
+</html>

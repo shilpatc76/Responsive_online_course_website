@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Courses — Learnify</title>
+    <meta name="description"
+        content="Browse 500+ expert-led courses in development, design, data science, marketing, and business. Filter by category, level, and price." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+    <!-- ══ NAVBAR ══════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🎓</div>
+                <span>Learnify</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline">Sign In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#testimonials">Reviews</a>
+        <a href="#" class="btn btn-outline">Sign In</a>
+        <a href="#" class="btn btn-primary">Get Started Free</a>
+    </div>
+
+    <!-- ══ PAGE HERO ════════════════════════════ -->
+    <section class="page-hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+        </div>
+        <div class="container" style="position:relative; z-index:2;">
+            <span class="section-label">✦ 500+ Courses</span>
+            <h1 class="section-title" style="font-size: clamp(2rem,5vw,3.5rem); margin-bottom:16px;">
+                Discover Your Next <span class="gradient-text">Skill</span>
+            </h1>
+            <p style="font-size:1.1rem; color:var(--text-secondary);">Find the perfect course to advance your career and
+                unlock your potential.</p>
+        </div>
+    </section>
+
+    <!-- ══ COURSES MAIN ═════════════════════════ -->
+    <section class="courses-page">
+        <div class="container">
+            <div class="courses-page-layout">
+
+                <!-- Sidebar -->
+                <aside id="sidebar-filters">
+                    <div class="sidebar-card">
+                        <div class="sidebar-title">Difficulty Level</div>
+                        <div class="filter-group">
+                            <label class="filter-item"><input type="checkbox" value="Beginner"> Beginner <span
+                                    class="filter-count">5</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Intermediate"> Intermediate <span
+                                    class="filter-count">4</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Advanced"> Advanced <span
+                                    class="filter-count">3</span></label>
+                        </div>
+                    </div>
+                    <div class="sidebar-card">
+                        <div class="sidebar-title">Price</div>
+                        <div class="filter-group">
+                            <label class="filter-item"><input type="checkbox" value="free"> Free <span
+                                    class="filter-count">2</span></label>
+                            <label class="filter-item"><input type="checkbox" value="paid"> Paid <span
+                                    class="filter-count">10</span></label>
+                        </div>
+                    </div>
+                    <div class="sidebar-card">
+                        <div class="sidebar-title">Category</div>
+                        <div class="filter-group">
+                            <label class="filter-item"><input type="checkbox" value="Development"> Development <span
+                                    class="filter-count">4</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Design"> Design <span
+                                    class="filter-count">2</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Data Science"> Data Science <span
+                                    class="filter-count">2</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Business"> Business <span
+                                    class="filter-count">2</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Marketing"> Marketing <span
+                                    class="filter-count">1</span></label>
+                            <label class="filter-item"><input type="checkbox" value="Photography"> Photography <span
+                                    class="filter-count">1</span></label>
+                        </div>
+                    </div>
+                    <div class="sidebar-card">
+                        <div class="sidebar-title">Rating</div>
+                        <div class="filter-group">
+                            <label class="filter-item"><input type="checkbox"> ★★★★★ 4.5+ <span
+                                    class="filter-count">9</span></label>
+                            <label class="filter-item"><input type="checkbox"> ★★★★☆ 4.0+ <span
+                                    class="filter-count">3</span></label>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main content -->
+                <div>
+                    <!-- Toolbar -->
+                    <div class="courses-toolbar">
+                        <div class="search-box">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" id="course-search"
+                                placeholder="Search courses, topics, instructors..." />
+                        </div>
+                    </div>
+                    <div class="category-tabs" id="category-tabs" style="margin-bottom:24px;">
+                        <!-- Rendered by courses.js -->
+                    </div>
+                    <p class="results-count" id="results-count">Showing 12 of 12 courses</p>
+                    <div class="courses-grid" id="all-courses-grid">
+                        <!-- Rendered by courses.js -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ═══════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo" style="display:inline-flex">
+                        <div class="logo-icon">🎓</div>
+                        <span>Learnify</span>
+                    </a>
+                    <p>Empowering learners worldwide with world-class education. Learn anything, anywhere, at your own
+                        pace.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">𝕏</a>
+                        <a href="#" class="social-icon">in</a>
+                        <a href="#" class="social-icon">▶</a>
+                        <a href="#" class="social-icon">◎</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">UI/UX Design</a></li>
+                        <li><a href="courses.html">Data Science</a></li>
+                        <li><a href="courses.html">Marketing</a></li>
+                        <li><a href="courses.html">Photography</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Partnerships</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Student FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2024 Learnify. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/courses.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

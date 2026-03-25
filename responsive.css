@@ -1,0 +1,325 @@
+/* ═══════════════════════════════════════════
+   LEARNIFY — Responsive Styles
+═══════════════════════════════════════════ */
+
+/* ── ≤1200px Large tablets / small desktops ─ */
+@media (max-width: 1200px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses-grid.four-col {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+
+    .footer-grid .footer-col:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .courses-page-layout {
+        grid-template-columns: 240px 1fr;
+    }
+}
+
+/* ── ≤992px Tablets ──────────────────────── */
+@media (max-width: 992px) {
+    :root {
+        --navbar-height: 64px;
+    }
+
+    .nav-links,
+    .nav-actions {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hero-title {
+        font-size: clamp(2.4rem, 6vw, 3.5rem);
+    }
+
+    .hero-stats {
+        gap: 24px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses-grid.four-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .testimonial-card {
+        width: calc(50% - 14px);
+    }
+
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .enroll-card {
+        position: relative;
+        top: 0;
+        max-width: 460px;
+    }
+
+    .courses-page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: relative;
+        top: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .newsletter-card {
+        padding: 48px 32px;
+    }
+}
+
+/* ── ≤768px Mobile ───────────────────────── */
+@media (max-width: 768px) {
+    .section {
+        padding: 72px 0;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero {
+        min-height: 100vh;
+        padding-top: calc(var(--navbar-height) + 20px);
+    }
+
+    .hero-title {
+        font-size: 2.4rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        max-width: 320px;
+        justify-content: center;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-divider {
+        height: 30px;
+    }
+
+    .courses-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-grid.four-col {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+
+    .stat-number {
+        font-size: 2.2rem;
+    }
+
+    .testimonial-card {
+        width: calc(85vw);
+    }
+
+    .category-tabs {
+        gap: 6px;
+    }
+
+    .cat-tab {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+    }
+
+    .newsletter-card {
+        padding: 40px 24px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form input {
+        border-radius: var(--radius-md);
+    }
+
+    .newsletter-form .btn {
+        border-radius: var(--radius-md);
+        width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .page-hero {
+        padding: 120px 0 60px;
+    }
+
+    .sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .detail-hero {
+        padding: 100px 0 40px;
+    }
+
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .enroll-card {
+        max-width: 100%;
+    }
+
+    .tabs {
+        gap: 0;
+        overflow-x: auto;
+    }
+
+    .tab-btn {
+        white-space: nowrap;
+    }
+
+    .accordion-header {
+        padding: 14px 18px;
+    }
+
+    .lesson-list {
+        padding: 4px 18px 16px;
+    }
+}
+
+/* ── ≤480px Small phones ─────────────────── */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-stat-value {
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-title {
+        font-size: 1.6rem;
+    }
+
+    .tNav-btn {
+        width: 38px;
+        height: 38px;
+    }
+
+    .hero-stats {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero-divider {
+        display: none;
+    }
+
+    .footer-social {
+        flex-wrap: wrap;
+    }
+
+    .mobile-menu a {
+        font-size: 1.2rem;
+    }
+}
